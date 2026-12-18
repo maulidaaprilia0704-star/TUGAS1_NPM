@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>April Fashion</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #593d48;
+}
+
+header {
+    background: #e9a8bf;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    background: white;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b44c75;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fce0e9;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #d8799d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+section {
+    padding: 45px 8%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #b44c75;
+}
+
+.produk {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kartu {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ead0d9;
+}
+
+.kartu .foto {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.kartu h3 {
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #e9b6c9;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #f2bfd0;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #e9b6c9;
+    border-radius: 8px;
+}
+
+button {
+    background: #d8799d;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background: #e9a8bf;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .produk {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 APRIL FASHION 🌸</h1>
+    <p>Fashion Cantik untuk Setiap Hari</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#produk">Produk</a>
+    <a href="#layanan">Daftar Harga</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<div class="hero" id="beranda">
+    <h1>Welcome to April Fashion</h1>
+    <p>Temukan koleksi pakaian wanita yang cantik,
+    elegan, dan nyaman digunakan.</p>
+    <a href="#produk" class="btn">Lihat Produk</a>
+</div>
+
+<section id="produk">
+    <h2>♡ Koleksi Produk Kami ♡</h2>
+
+    <div class="produk">
+        <div class="kartu">
+            <div class="foto">👗</div>
+            <h3>Dress Wanita</h3>
+            <p>Rp150.000</p>
+        </div>
+
+        <div class="kartu">
+            <div class="foto">👚</div>
+            <h3>Blouse</h3>
+            <p>Rp85.000</p>
+        </div>
+
+        <div class="kartu">
+            <div class="foto">👖</div>
+            <h3>Celana Wanita</h3>
+            <p>Rp100.000</p>
+        </div>
+
+        <div class="kartu">
+            <div class="foto">🧥</div>
+            <h3>Outer</h3>
+            <p>Rp120.000</p>
+        </div>
+
+        <div class="kartu">
+            <div class="foto">🧕</div>
+            <h3>Hijab</h3>
+            <p>Rp45.000</p>
+        </div>
+
+        <div class="kartu">
+            <div class="foto">👔</div>
+            <h3>Tunik</h3>
+            <p>Rp110.000</p>
+        </div>
+    </div>
+</section>
+
+<section id="layanan">
+    <h2>Daftar Produk dan Harga</h2>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Nama Produk</th>
+            <th>Harga</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Dress Wanita</td>
+            <td>Rp150.000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Blouse</td>
+            <td>Rp85.000</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Celana Wanita</td>
+            <td>Rp100.000</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Outer</td>
+            <td>Rp120.000</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Hijab</td>
+            <td>Rp45.000</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Tunik</td>
+            <td>Rp110.000</td>
+        </tr>
+    </table>
+</section>
+
+<section id="kontak">
+    <h2>Hubungi Kami ♡</h2>
+
+    <form onsubmit="kirimPesan(event)">
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Subjek" required>
+        <textarea placeholder="Tulis Pesan Anda" rows="5"
+        required></textarea>
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
+
+<footer>
+    <h3>April Fashion</h3>
+    <p>Nama: NUR MAULIDA APRILIA</p>
+    <p>NPM: 2510010185</p>
+    <p>Kelas: 3A NONREG BJB</p>
+    <p>© 2026 April Fashion</p>
+</footer>
+
+<script>
+function kirimPesan(event) {
+    event.preventDefault();
+    alert("Terima kasih! Pesan Anda berhasil dikirim.");
+}
+</script>
+
+</body>
+</html>

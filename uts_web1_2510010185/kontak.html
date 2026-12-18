@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - April Fashion</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff5f8;
+            color: #593d48;
+        }
+
+        header {
+            background: #e9a8bf;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: white;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #b44c75;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #b44c75;
+            margin-bottom: 25px;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #e9b6c9;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #d8799d;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #e9a8bf;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 APRIL FASHION 🌸</h1>
+    <p>Hubungi Kami</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="index.html#produk">Produk</a>
+    <a href="kontak.html">Kontak</a>
+</nav>
+
+<main>
+    <h2>♡ Formulir Kontak ♡</h2>
+
+    <form onsubmit="kirimPesan(event)">
+        <label>Nama Lengkap</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Subjek</label>
+        <input type="text" required>
+
+        <label>Pesan</label>
+        <textarea rows="5" required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</main>
+
+<footer>
+    <p>April Fashion © 2026</p>
+    <p>Nama: NUR MAULIDA APRILIA</p>
+    <p>NPM: 2510010185</p>
+    <p>Kelas: 3A NONREG BJB</p>
+</footer>
+
+<script>
+function kirimPesan(event) {
+    event.preventDefault();
+    alert("Terima kasih, pesan berhasil dikirim!");
+}
+</script>
+
+</body>
+</html>
